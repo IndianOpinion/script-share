@@ -6,6 +6,12 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- README: the Composer install now adds the GitHub repository as a `vcs`
+  source with `"no-api": true`, since the package is not on Packagist yet
+  (#4).
+
 ## [0.1.0] - 2026-11-14
 
 ### Added
