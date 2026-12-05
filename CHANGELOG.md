@@ -6,6 +6,12 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- CI workflow: lint, phpcs, PHPStan, PHPUnit with the golden corpus, the
+  golden-file check and the no-Composer examples on PHP 8.1, 8.2 and 8.3,
+  as CONTRIBUTING describes (#5).
+
 ## [0.1.0] - 2026-11-14
 
 ### Added
